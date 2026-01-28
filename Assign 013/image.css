@@ -1,0 +1,129 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: aliceblue;
+    height: 100%;
+    width: 100%;
+}
+
+#gallery {
+    height: auto;
+    width: 100%;
+    padding: 2rem;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    position: relative;
+}
+
+#newImages{
+    height: auto;
+    padding: 1rem;
+    width: 100%;
+    display: flex;
+    gap:2rem;
+}
+#newImage{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:3rem;
+    width:3rem;
+    border: none;
+    background-color: yellowgreen;
+}
+i{
+    font-size: 2rem;
+    color: #ffffff;
+}
+.dream {
+    height: 540px;
+    width: 471px;
+}
+
+.gallery_box {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.options {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2rem;
+}
+._Image{
+    height:2.5rem;
+    width:6rem;
+    border-radius: 15px;
+    border:2px solid #000000;
+    font-size: 1rem;
+    font-weight: 400;
+}
+.deleteBtn{
+    background-color: red;
+    color: #ffffff;
+}
+.replaceBtn{
+    background-color: yellow;
+    color: #000000;
+}
+.cloneBtn{
+    background-color: yellowgreen;
+    color: #000000;
+}
+.highlightBtn{
+    background-color: gold;
+    color: #000000;
+}
+
+#userInput{
+    border: none;
+    height:3rem;
+    width:100rem;
+    font-size: 1.3rem;
+    border-radius: 5px;
+    text-indent: 20px;
+    background-color: khaki;
+}
+#replaceShow{
+    display: none;
+    background-color: bisque;
+    height: 15rem;
+    width: 90rem;
+    position: fixed;
+    top:30rem;
+    /* display: flex; */
+    justify-content: center;
+    align-items: center;
+    z-index: 2;
+    left:18rem;
+    gap: 2rem;
+    border-radius: 15px;
+}
+#replaceInput{
+    background-color: beige;
+    border: none;
+    height: 3rem;
+    width: 80rem;
+    text-indent: 1rem;
+    font-size: 1.3rem;
+    border-radius: 10px;
+}
+#okForReplace{
+    background-color: burlywood;
+    height: 3rem;
+    width: 6rem;
+    color:#ffffff;
+    font-size: 1.7rem;
+    border-radius: 5px;
+    border: none;
+}
+.lightHigh{
+    border:10px solid red;
+}

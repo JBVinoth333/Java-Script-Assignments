@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://kit.fontawesome.com/0b23e1ba8c.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="agecal.css">
+    <script src="agecal.js" defer></script>
+
+</head>
+
+<body>
+    <main>
+        <div id="container">
+            <div id="sectionInput">
+
+                <div class="childInput">
+                    <label for="day">Day</label><br>
+                    <input type="number" name="day" id="day">
+                </div>
+                <div class="childInput">
+                    <label for="month">Month</label><br>
+                    <input type="number" name="month" id="month">
+                </div>
+                <div class="childInput">
+                    <label for="year">Year</label><br>
+                    <input type="number" name="year" id="year">
+                </div>
+            </div>
+            <div id="container2">
+                <div id="sectionOutput">
+                    <p><span id="opYear">--</span>years</p>
+                    <p><span id="opMonth">--</span>months</p>
+                    <p><span id="opDay">--</span>days</p>
+                </div>
+                <button id="submit" type="submit" onclick="submit()">
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+            <div id="alert">
+
+            </div>
+            <div id="output">
+                <p>You are <span id="result">--</span></p>
+                <p><span id="reYear">--</span>years</p>
+                <p><span id="reMonth">--</span>months</p>
+                <p><span id="reDay">--</span>days</p>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+
+</html>

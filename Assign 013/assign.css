@@ -1,0 +1,106 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: #F9F9F9;
+    height:100%;
+    width:100%;
+}
+main{
+    height:100%;
+    width:100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 5rem;
+    gap: 2rem;
+}
+#tasks{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+.task{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    gap:2rem;
+}
+#add_Task{
+    background-color:lightgreen ;
+    border: 5px solid green;
+    border-radius: 20px;
+    font-size: 20px;
+    height: 3rem;
+    width: 10rem;
+}
+#userInput{
+    border: 1px solid rgb(238,238,238);
+    height: 3rem;
+    width: 25rem;
+    text-indent: 1rem;
+    font-size: 1rem;
+    border-radius: 1.2rem;
+}
+#getInput{
+    display: flex;
+    gap: 2rem;
+}
+.editBtn{
+    background-color: #1896F3;
+    color:#ffffff;
+    border: 1px solid rgb(238,238,238);
+    height: 2.8rem;
+    width: 7rem;
+    font-size: 1rem;
+    border-radius: 1rem;
+}
+.deleteBtn{
+    background-color: #F44739;
+    color:#ffffff;
+    border: 1px solid rgb(238,238,238);
+    height: 2.8rem;
+    width: 7rem;
+    font-size: 1rem;
+    border-radius: 1rem;
+}
+.new_Task{
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    align-items: center;
+}
+.options{
+    display: flex;
+    gap:1.5rem;
+}
+.task{
+    border:none;
+    border-color: transparent;
+    font-size:1.5rem;
+    width:15rem;
+    height: 4rem;
+    border-radius: 20px;
+    text-indent: 10px;
+}
+.currentEdit{
+    background-color: lightcyan;
+    border:5px solid cyan;
+    font-size:1.5rem;
+    width:15rem;
+    height: 4rem;
+    border-radius: 20px;
+    text-indent: 10px;
+}
+.editOk{
+    background-color:lightgreen ;
+    border: 5px solid green;
+    height: 2.8rem;
+    width: 7rem;
+    color: #000000;
+    font-size: 1rem;
+    border-radius: 1rem;
+}
+

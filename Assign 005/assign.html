@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="assign005.css">
+    <script src="assign005.js" defer></script>
+</head>
+
+<body>
+    <main>
+        <div id="box">
+            <h1>1.Number of days</h1>
+            <div>
+                <label for="year">Year</label>
+                <input type="number" name="year" id="year" placeholder="YYYY">
+                <label for="month">Month</label>
+                <input type="number" name="month" id="month" placeholder="MM">
+            </div>
+            <button type="submit" onclick="month()">SUBMIT</button>
+            <p>Number of days : <span id="days">--</span>
+            </p>
+        </div>
+
+
+
+
+
+        <div id="box">
+            <h1>2.Milliseconds to date.</h1>
+            <button type="submit" onclick="milliToDay()">View</button>
+            <p>Milliseconds : <span id="ms"></span></p>
+            <p>Date : <span id="date"></span></p>
+        </div>
+
+
+
+
+
+
+        <div id="box">
+            <h1>3. Compare two dates </h1>
+            <label for="date1">Date 1</label>
+            <input type="date" name="date1" id="date1">
+            <label for="date2">Date 2</label>
+            <input type="date" name="date2" id="date2">
+            <button type="submit" onclick="compare()">Compare</button>
+            <p id="compare"></p>
+        </div>
+
+
+
+
+
+
+
+
+        <div id="box">
+            <h1>4.Check weekend</h1>
+            <label for="week"></label>
+            <input type="date" name="week" id="week">
+            <button type="submit" onclick="weekend()">Check</button>
+            <p>This day is : <span id="wEnd"></span></p>
+        </div>
+
+
+
+
+
+
+        <div id="box">
+            <h1>5.Next birthday countdown</h1>
+            <label for="birthDate">Birth Date : </label>
+            <input type="date" name="birthDate" id="birthDate">
+            <p id="nextDate">--------</p>
+            <button type="submit" onclick="nextBirthDay()">SUBMIT</button>
+        </div>
+
+
+
+
+
+
+
+        <div id="box">
+            <h1>6.quotes inside quotes</h1>
+            <button type="submit" onclick="quote()">VIEW</button>
+            <p id="quote">""</p>
+        </div>
+
+
+
+
+
+
+
+
+
+        <div id="box">
+            <h1>7. template literals</h1>
+            <label for="name">Name : </label>
+            <input type="text" name="name" id="name">
+            <label for="age">Age : </label>
+            <input type="number" name="age" id="age" placeholder="00">
+            <button type="submit" onclick="poem()">SUBMIT</button>
+            <p id="message"></p>
+        </div>
+
+
+
+
+
+
+
+        <div id="box">
+            <h1>8.Short form of month</h1>
+            <input type="number" name="month" id="montha" placeholder="00">
+           <button type="submit" onclick="shortMonth()">SUBMIT</button>
+           <p id="msg">This month short form is : <span id="short"></span></p>
+        </div>
+
+ 
+
+
+
+
+
+
+
+        <div id="box">
+            <h1>9.current time.</h1>
+            <button type="submit" onclick="time()">CLICK</button>
+            <p id="m"></p>
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
+        <div id="box">
+            <h1>10.current time in:</h1>
+            <button type="submit" onclick="currenttime()">CLICK</button>
+            <p>Asia/Kolkata :  <span id="as">--</span></p>
+            <p>America/New_York :  <span id="amer">--</span></p>
+            <p>Europe/London : <span id="eur"></span></p>
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+        <div id="box">
+            <h1>11.current date </h1>
+            <button type="submit" onclick="currentdate()">SHOW</button>
+            <p>United States :  <span id="en">--</span></p>
+            <p>Germany : <span id="de">--</span>
+            </p>
+            <p>Japan : <span id="ja">--</span></p>
+            <p>Egypt : <span id="ar">--</span></p>
+        </div>
+    </main>
+</body>
+
+</html>
